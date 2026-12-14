@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Prometheus-Metrics-Integration?style=flat-square&logo=github&color=gold" alt="GitHub Stars" />
+  <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Prometheus-Metrics-Integration?style=flat-square&logo=github&color=gold" alt="GitHub_Stars" />
   <img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Prometheus-Metrics-Integration?style=flat-square&logo=github&color=blue" alt="GitHub Forks" />
   <img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Prometheus-Metrics-Integration?style=flat-square&logo=github&color=green" alt="GitHub Issues" />
   <img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Prometheus-Metrics-Integration?style=flat-square&color=orange" alt="License" />
@@ -68,7 +68,7 @@ The **observability & monitoring market** is estimated at **$17–25B+ (2024)** 
 
 ## Open-Source GitHub Projects
 
-| Project | ⭐ Stars | Description |
+| Project | ⭐ GitHub_Stars | Description |
 |---------|---------|-------------|
 | **[Thanos](https://github.com/thanos-io/thanos)** | [![GitHub Repo stars](https://img.shields.io/github/stars/thanos-io/thanos?style=social&color=white)](https://github.com/thanos-io/thanos/stargazers) | Open-source Prometheus long-term storage (Apache-2.0) with **unlimited retention via object storage** (S3, GCS), global query view across multiple Prometheus instances, and downsampling for cost-efficient historical analysis. Deployment typically uses a Thanos Sidecar alongside Prometheus or Thanos Receive for remote write ingestion. **Best for**: teams with multiple Prometheus servers needing a unified global query layer and indefinite retention. |
 | **[VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics)** | [![GitHub Repo stars](https://img.shields.io/github/stars/VictoriaMetrics/VictoriaMetrics?style=social&color=white)](https://github.com/VictoriaMetrics/VictoriaMetrics/stargazers) | Fast, cost-effective time-series database (Apache-2.0) compatible with Prometheus remote write and read APIs. Emphasizes **high performance, low resource requirements, and high compression ratios**. Available as single-node or cluster versions. **Best for**: teams wanting Prometheus-compatible storage with minimal operational footprint—often the pragmatic choice when Thanos's multi-component architecture feels heavy. |
@@ -80,7 +80,7 @@ The **observability & monitoring market** is estimated at **$17–25B+ (2024)** 
 | **[TimescaleDB](https://github.com/timescale/timescaledb)** | [![GitHub Repo stars](https://img.shields.io/github/stars/timescale/timescaledb?style=social&color=white)](https://github.com/timescale/timescaledb/stargazers) | PostgreSQL extension for time-series data. Hypertable partitioning, continuous aggregates, compression. Used with Telegraf for SQL-queryable Prometheus metrics storage. |
 | **[Loki](https://github.com/grafana/loki)** | [![GitHub Repo stars](https://img.shields.io/github/stars/grafana/loki?style=social&color=white)](https://github.com/grafana/loki/stargazers) | Log aggregation system inspired by Prometheus architecture. Often paired with Prometheus for unified metrics + logs. Not a metrics store but relevant in the ecosystem. |
 
-> **Sorting**: By GitHub stars descending (approximate counts as of 2026). Star badges link to each repo's stargazers page.
+> **Sorting**: By GitHub_Stars descending (approximate counts as of 2026). Stars_Badges link to each repo's stargazers page.
 
 ### Additional Strong Open-Source Options
 
